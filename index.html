@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>ALS RealEstate</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    scroll-behavior:smooth;
+}
+
+/* Common Section Style */
+.section{
+    min-height:100vh;
+    background-size:cover;
+    background-position:center;
+}
+
+.overlay{
+    background:rgba(0,0,0,0.7);
+    min-height:100vh;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    position:fixed;
+    width:100%;
+    background:rgba(0,0,0,0.8);
+    padding:15px;
+    text-align:center;
+    z-index:1000;
+}
+
+nav a{
+    color:white;
+    margin:15px;
+    text-decoration:none;
+    font-size:18px;
+    font-weight:bold;
+}
+
+nav a:hover{
+    color:#00ffcc;
+}
+
+/* Header */
+header{
+    text-align:center;
+    padding-top:80px;
+}
+
+/* Home */
+#home{
+    background:url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c') no-repeat center/cover;
+    text-align:center;
+}
+
+.banner{
+    width:200px;
+    height:200px;
+    object-fit:cover;
+    border-radius:10px;
+    margin-top:20px;
+}
+
+.btn{
+    padding:12px 25px;
+    background:#27ae60;
+    color:white;
+    border:none;
+    border-radius:5px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.btn:hover{
+    background:#2ecc71;
+}
+
+/* Features */
+.features{
+    display:flex;
+    justify-content:center;
+    margin-top:40px;
+}
+
+.card{
+    background:white;
+    color:black;
+    margin:15px;
+    padding:20px;
+    border-radius:10px;
+    width:220px;
+    text-align:center;
+}
+
+/* About */
+#about{
+    background:url('https://images.unsplash.com/photo-1560518883-ce09059eeffa') no-repeat center/cover;
+    text-align:center;
+}
+
+.services{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+}
+
+.service{
+    background:white;
+    color:black;
+    margin:15px;
+    padding:20px;
+    border-radius:10px;
+    width:200px;
+}
+
+/* Properties */
+
+/* Contact */
+#contact{
+    background:url('https://images.unsplash.com/photo-1522708323590-d24dbb6b0267') no-repeat center/cover;
+    text-align:center;
+}
+
+.contact-box{
+    background:white;
+    color:black;
+    display:inline-block;
+    padding:30px;
+    border-radius:10px;
+    margin-top:40px;
+}
+
+.insta-btn{
+    display:inline-block;
+    margin-top:15px;
+    padding:10px;
+    background:#e1306c;
+    color:white;
+    text-decoration:none;
+    border-radius:5px;
+}
+
+/* Footer */
+footer{
+    background:#111;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- Navbar -->
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+
+<a href="#contact">Contact</a>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="section">
+<div class="overlay">
+
+<header>
+<h1>ALS Land Real Estate</h1>
+<img src="C:\Users\Subburaj B\OneDrive\Desktop\html\New folder\pic1.png" class="banner">
+<h2>Find Your Dream Land</h2>
+<p>Buy, Sell & Rent Properties Easily</p>
+<button class="btn">Explore</button>
+</header>
+
+<div class="features">
+<div class="card">🏠 Buy</div>
+<div class="card">💰 Sell</div>
+<div class="card">📍 Rent</div>
+</div>
+
+</div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="section">
+<div class="overlay">
+
+<header><h1>About Us</h1></header>
+
+<p style="text-align:center; max-width:700px; margin:auto;">
+Dream Land Real Estate helps you buy, sell, and rent properties easily with trusted service.
+</p>
+<img src="C:\Users\Subburaj B\OneDrive\Desktop\html\New folder\Screenshot 2026-06-08 192453.png" class="banner">
+ 
+
+<div class="services">
+<div class="service">Property Buying</div>
+<div class="service">Property Selling</div>
+<div class="service">Rental</div>
+<div class="service">Consultation</div>
+</div>
+
+</div>
+</section>
+
+<!-- PROPERTIES -->
+
+<!-- CONTACT -->
+<section id="contact" class="section">
+<div class="overlay">
+
+<header><h1>Contact Us</h1></header>
+
+<div class="contact-box">
+<p>Ayyappan G</p>
+<a href="tel:+919865456774">📞 +91 98654 56774</a>
+
+<p>Lakshmana Subash A</p>
+<a href="tel:+919789306774">📞 +91 97893 06774</a>
+
+<br><br>
+
+<a href="https://www.instagram.com/als_realestate?igsh=bGh4bzEycTQ1dDRi" 
+target="_blank" class="insta-btn">
+📸 Instagram
+</a>
+</div>
+
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+&copy; 2026 ALS RealEstate
+</footer>
+
+</body>
+</html>
